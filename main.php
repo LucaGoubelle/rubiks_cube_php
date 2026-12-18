@@ -1,7 +1,7 @@
 <?php
 
-require_once "rubikHP/index.php";
-require_once "solverHelpers/index.php";
+require_once "rubikHP/all.php";
+require_once "solverHelpers/all.php";
 
 $printer = new CubePrinter();
 $mover = new Mover();

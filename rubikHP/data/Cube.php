@@ -27,6 +27,7 @@ class Cube {
             "down" => $this->down
         ];
     }
+    
 }
 
 ?>

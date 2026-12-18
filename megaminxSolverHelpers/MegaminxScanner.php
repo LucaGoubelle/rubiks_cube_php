@@ -29,6 +29,7 @@ class MegaminxScanner {
         //todo: implement this
         return "???";
     }
+    
 }
 
 ?>
