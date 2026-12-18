@@ -1,5 +1,6 @@
 <?php
 
+// CUBE SECTION
 require_once "solverHelpers/ColorDetector.php";
 require_once "solverHelpers/CrownScanner.php";
 require_once "solverHelpers/CubeAlgorithms.php";
@@ -17,5 +18,8 @@ require_once "solverHelpers/scanners/Cube5x5Scanner.php";
 
 require_once "solverHelpers/advanced/OLLScanner.php";
 require_once "solverHelpers/advanced/PLLScanner.php";
+
+// MINX PUZZLES
+require_once "solverHelpers/megaminx/MegaminxScanner.php";
 
 ?>

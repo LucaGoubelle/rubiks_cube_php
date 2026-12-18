@@ -3,6 +3,7 @@
 require_once "rubikHP/data/Cube.php";
 
 class Cube2x2Scanner {
+
     public function scanCorner(Cube $cube, string $orient): string {
         $last = count($cube->front) - 1;
         $hmap = [
@@ -32,6 +33,7 @@ class Cube2x2Scanner {
         $hmap["down_back_left"] = $this->scanCorner($cube, "down_back_left");
         return $hmap;
     }
+    
 }
 
 ?>

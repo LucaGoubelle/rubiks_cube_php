@@ -55,6 +55,7 @@ class Cube3x3Scanner extends Cube2x2Scanner {
         $hmap["down_back"] = self::scanEdge($cube, "down_back");
         return $hmap;
     }
+    
 }
 
 ?>

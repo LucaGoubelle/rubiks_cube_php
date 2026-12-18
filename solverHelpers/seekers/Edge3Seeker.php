@@ -22,6 +22,7 @@ class Edge3Seeker {
         }
         return $targetedOrient . "::" . $targetedColor;
     }
+    
 }
 
 ?>

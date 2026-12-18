@@ -47,6 +47,7 @@ class Cube4x4Scanner extends Cube3x3Scanner {
         ];
         return (array_key_exists($orient, $hmap)) ? $hmap[$orient] : "???";
     }
+    
 }
 
 ?>

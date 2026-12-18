@@ -4,6 +4,7 @@ require_once "Cube4x4Scanner.php";
 require_once "rubikHP/data/Cube.php";
 
 class Cube5x5Scanner extends Cube4x4Scanner {
+    
     public function scanMicEdge(Cube $cube, string $orient){
         $hmap = [
             "up_front:left" => "",
@@ -47,6 +48,7 @@ class Cube5x5Scanner extends Cube4x4Scanner {
         ];
         return (array_key_exists($orient, $hmap)) ? $hmap[$orient] : "???";
     }
+
 }
 
 ?>

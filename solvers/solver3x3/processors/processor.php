@@ -1,7 +1,7 @@
 <?php
 
 class Processor {
-    private $data;
+    protected $data;
 
     public function __construct(){
         $this->data = [];

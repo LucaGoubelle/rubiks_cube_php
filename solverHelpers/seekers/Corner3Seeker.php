@@ -22,6 +22,7 @@ class Corner3Seeker {
         }
         return $targetedOrient."::".$targetedColors;
     }
+    
 }
 
 ?>
