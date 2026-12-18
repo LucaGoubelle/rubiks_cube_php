@@ -17,25 +17,25 @@ class CubeStrDumper {
     }
 
     private function dumpFace(array $face): string {
-        $content = "";
-        foreach($face as $row){
-            foreach($row as $elem){
-                $content .= (array_key_exists($elem, $this->hmap)) ? $this->hmap[$elem] : "?";
-            }
-        }
-        return $content;
+        $content = [];
+        foreach($face as $row)
+            foreach($row as $elem)
+                array_push($content, 
+                    (array_key_exists($elem, $this->hmap)) ? $this->hmap[$elem] : "?");
+        return implode("", $content);
     }
 
     public function dump(Cube $cube): string {
-        $content = "";
-        $content .= $this->dumpFace($cube->back) . "_";
-        $content .= $this->dumpFace($cube->up) . "_";
-        $content .= $this->dumpFace($cube->front) . "_";
-        $content .= $this->dumpFace($cube->left) . "_";
-        $content .= $this->dumpFace($cube->right) . "_";
-        $content .= $this->dumpFace($cube->down);
-        return $content;
+        $content = [];
+        array_push($content, $this->dumpFace($cube->back) . "_");
+        array_push($content, $this->dumpFace($cube->up) . "_");
+        array_push($content, $this->dumpFace($cube->front) . "_");
+        array_push($content, $this->dumpFace($cube->left) . "_");
+        array_push($content, $this->dumpFace($cube->right) . "_");
+        array_push($content, $this->dumpFace($cube->down));
+        return implode("", $content);
     }
+    
 }
 
 ?>

@@ -12,21 +12,25 @@ class PLLScanner {
         ];
     }
 
-    public function scanPLL($cube){
-        $result = "";
-        foreach($cube->front[0] as $elem)
-            $result .= $this->hmap[$elem];
-        $result .= "_";
-        foreach($cube->right[0] as $elem)
-            $result .= $this->hmap[$elem];
-        $result .= "_";
-        foreach($cube->back[0] as $elem)
-            $result .= $this->hmap[$elem];
-        $result .= "_";
-        foreach($cube->left[0] as $elem)
-            $result .= $this->hmap[$elem];
-        return $result;
+    private function scanRow($face){
+        $result = [];
+        foreach($face[0] as $elem)
+            array_push($result, $this->hmap[$elem]);
+        return implode("", $result);
     }
+
+    public function scanPLL($cube){
+        $result = [];
+        array_push($result, $this->scanRow($cube->front));
+        array_push($result, "_");
+        array_push($result, $this->scanRow($cube->right));
+        array_push($result, "_");
+        array_push($result, $this->scanRow($cube->back));
+        array_push($result, "_");
+        array_push($result, $this->scanRow($cube->left));
+        return implode("", $result);
+    }
+    
 }
 
 ?>

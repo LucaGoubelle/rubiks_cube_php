@@ -20,11 +20,11 @@ class CentersCaster {
     }
 
     protected function getStringCenters(string $colorToFilter, array $centers): string {
-        $content = "";
+        $content = [];
         foreach($centers as $row)
             foreach($row as $elem)
-                $content .= ($elem == $colorToFilter) ? "1" : "0";
-        return $content;
+                array_push($content, ($elem == $colorToFilter) ? "1" : "0");
+        return implode("", $content);
     }
 
     protected function extractCenters($actualFace){

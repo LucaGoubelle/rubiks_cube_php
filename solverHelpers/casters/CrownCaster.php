@@ -1,15 +1,17 @@
 <?php
 
 class CrownCaster {
+    
     public function cast($crown){
-        $result = "";
+        $result = [];
         foreach($crown as $row){
             foreach($row as $elem)
-                $result .= ($elem=="yellow") ? "1" : "0";
-            $result .= "_"; 
+                array_push($result, ($elem=="yellow") ? "1" : "0");
+            array_push($result, "_"); 
         }
-        return $result;
+        return implode("", $result);
     }
+    
 }
 
 ?>
