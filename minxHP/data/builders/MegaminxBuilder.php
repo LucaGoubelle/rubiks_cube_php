@@ -1,11 +1,17 @@
 <?php
 
-require_once "Minx.php";
+require_once "../Minx.php";
 
-class KilominxBuilder {
-    
+class MegaminxBuilder {
+
     private function buildFace($elem){
-        $result = [$elem, $elem, $elem, $elem, $elem];
+        $result = [
+            [
+                $elem, $elem, $elem, $elem, $elem,
+                $elem, $elem, $elem, $elem, $elem
+            ], 
+            [$elem]
+        ];
         return $result;
     }
 

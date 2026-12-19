@@ -31,6 +31,7 @@ class Minx {
         $this->back = $back;
         $this->down = $down;
     }
+    
 }
 
 ?>

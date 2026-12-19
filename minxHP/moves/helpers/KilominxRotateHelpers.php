@@ -5,12 +5,11 @@ require_once "MinxRotateHelpers.php";
 class KilominxRotateHelpers extends MinxRotateHelpers {
     
     public function genEmptyFace(){
-        $face = ["","","","",""];
-        return $face;
+        return ["","","","",""];
     }
 
     public function rotate($face){
-        $newFace = self::genEmptyFace();
+        $newFace = $this->genEmptyFace();
         
         $newFace[0] = $face[4];
         $newFace[1] = $face[0];
@@ -22,7 +21,7 @@ class KilominxRotateHelpers extends MinxRotateHelpers {
     }
 
     public function rotateAsync($face){
-        $newFace = self::genEmptyFace();
+        $newFace = $this->genEmptyFace();
         
         $newFace[0] = $face[1];
         $newFace[1] = $face[2];
@@ -31,6 +30,11 @@ class KilominxRotateHelpers extends MinxRotateHelpers {
         $newFace[4] = $face[0];
 
         return $newFace;
+    }
+
+    public function rotateTwice($face){
+        $newFace = $this->rotate($face);
+        return $this->rotate($newFace);
     }
 
     public function transfert($face, $newFace){

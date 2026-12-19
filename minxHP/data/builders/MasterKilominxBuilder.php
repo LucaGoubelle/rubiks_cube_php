@@ -1,6 +1,6 @@
 <?php
 
-require_once "Minx.php";
+require_once "../Minx.php";
 
 class MasterKilominxBuilder {
 
